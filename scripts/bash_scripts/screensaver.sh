@@ -1,3 +1,0 @@
-#!/bin/bash 
-
-omarchy-launch-screensaver
